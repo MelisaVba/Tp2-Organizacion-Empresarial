@@ -1,3 +1,7 @@
+# Tp2-Organizacion-Empresarial
+UTN - Trabajo práctico de Organización Empresarial 
+- Ajuste final del README para integración de rama
+=======
 # 📊 UTN - TP2 - Organización Empresarial  
 ## Análisis de Ventas con Git, GitHub y Jira
 
